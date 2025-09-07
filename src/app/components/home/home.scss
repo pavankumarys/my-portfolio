@@ -1,0 +1,61 @@
+.home-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  min-height: 100vh;
+  padding: 3rem 2rem;
+//   background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+//   color: #ffffff;
+
+  .intro {
+    .welcome {
+      font-size: 3rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+      animation: fadeInDown 1s ease forwards;
+    }
+    .profession {
+      font-size: 2rem;
+      font-weight: 500;
+      color: #ffd700;
+      margin-bottom: 1.5rem;
+      animation: fadeIn 1s ease 0.5s forwards;
+    }
+    .description {
+      max-width: 700px;
+      font-size: 1.1rem;
+      line-height: 1.8;
+      margin-bottom: 3rem;
+      animation: fadeIn 1s ease 1s forwards;
+    }
+  }
+
+  .status {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    font-weight: 500;
+    span a {
+      color: #ffdd57;
+      text-decoration: none;
+      margin: 0 0.5rem;
+      transition: color 0.3s;
+    }
+    span a:hover {
+      color: #ffffff;
+    }
+  }
+}
+
+/* Animations */
+@keyframes fadeInDown {
+  0% { opacity: 0; transform: translateY(-20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}

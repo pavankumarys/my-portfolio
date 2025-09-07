@@ -1,0 +1,78 @@
+.about-container {
+  padding: 4rem 2rem;
+  max-width: 1000px;
+  margin: auto;
+  h1, h2 {
+    color: #ffd700;
+  }
+
+  .intro {
+    text-align: center;
+    margin-bottom: 3rem;
+    p {
+      font-size: 1.1rem;
+      line-height: 1.8;
+    }
+  }
+
+.section {
+  margin-bottom: 3rem;
+
+  .education-list, .skills-list, .experience-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+  }
+
+  .card, .skill-card, .experience-card {
+    background: #ffffff;
+    padding: 2rem 1.5rem;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    flex: 1 1 320px;
+    border: 1px solid #e0e6ed;
+    transition: 
+      transform 0.2s ease,
+      box-shadow 0.2s ease,
+      border-color 0.2s ease,
+      background 0.2s ease;
+
+    position: relative;
+    overflow: hidden;
+
+    /* Removed flashy gradient, added subtle hover */
+    &::before {
+      content: none;
+    }
+
+    &:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+      border-color: #2575fc;
+      background: #fafcfe;
+    }
+
+    h3 {
+      color: #1f2d3d; /* Dark navy for professional heading */
+      margin-bottom: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+
+    p {
+      margin: 0.3rem 0;
+      color: #4a5568; /* Neutral gray for text */
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+  }
+}
+
+  ul {
+    list-style-type: disc;
+    padding-left: 1.5rem;
+    li {
+      margin-bottom: 0.5rem;
+    }
+  }
+}

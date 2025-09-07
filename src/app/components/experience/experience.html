@@ -1,0 +1,17 @@
+<div class="intro">
+    <h1>Experience</h1>
+  </div>
+<div class="experiences">
+  <div class="experience-card" *ngFor="let exp of experiences">
+    <h3>{{ exp.role }} – <span>{{ exp.company }}</span></h3>
+    <p class="duration">{{ exp.duration }}</p>
+
+    <!-- description -->
+    <p class="description">{{ exp.description }}</p>
+
+    <!-- details list -->
+    <ul>
+      <li *ngFor="let detail of exp.details">{{ detail }}</li>
+    </ul>
+  </div>
+</div>

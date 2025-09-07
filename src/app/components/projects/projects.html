@@ -1,0 +1,11 @@
+<div class="intro">
+    <h1>Projects</h1>
+  </div>
+<div class="projects-container container">
+  <div class="project-card" *ngFor="let project of projects">
+    <h3>{{project.name}}</h3>
+    <div *ngFor="let line of project.description">
+  <p>{{ line }}</p>
+   </div>
+  </div>
+</div>

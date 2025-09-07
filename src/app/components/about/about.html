@@ -1,0 +1,60 @@
+<!-- About Section -->
+<div class="about-container">
+  <!-- Intro -->
+  <div class="intro">
+    <h1>About Me</h1>
+    <p>{{ summary }}</p>
+
+    <!-- Resume Button -->
+    <div class="resume-btn">
+      <a href="https://drive.google.com/file/d/1LG7ef6vqmBlK9hHIWuqCleF5thn5C1fX/view?usp=sharing" target="_blank" rel="noopener">
+        Download Resume
+      </a>
+    </div>
+  </div>
+
+  <!-- Education -->
+  <div class="section">
+    <h2>Education</h2>
+    <div class="education-list">
+      <div *ngFor="let edu of education" class="card">
+        <h3>{{ edu.degree }}</h3>
+        <p><strong>{{ edu.institution }}</strong></p>
+        <p>{{ edu.year }} | {{ edu.details }}</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Achievements -->
+  <div class="section">
+    <h2>Achievements & Awards</h2>
+    <ul>
+      <li *ngFor="let ach of achievements">{{ ach }}</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Styles -->
+<style>
+.resume-btn {
+  text-align: center;
+  margin: 25px 0;
+}
+
+.resume-btn a {
+  background-color: #007BFF; /* Primary blue, change as needed */
+  color: white;
+  padding: 15px 35px;
+  font-size: 18px;
+  font-weight: 600;
+  border-radius: 12px;
+  text-decoration: none;
+  transition: background 0.3s, transform 0.2s;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.resume-btn a:hover {
+  background-color: #0056b3;
+  transform: scale(1.05);
+}
+</style>

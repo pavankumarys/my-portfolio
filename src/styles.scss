@@ -1,0 +1,27 @@
+/* Ensure the background covers the full page */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(120deg, #141e30 0%, #243b55 100%);
+  color: #eaeaea;
+  background-attachment: fixed; /* Keeps the background in place when scrolling */
+  background-size: cover;
+  scroll-behavior: smooth;
+//   color: #333;
+}
+
+section {
+  padding: 4rem 2rem;
+  max-width: 1000px;
+  margin: auto;
+  /* No background here, so the global gradient shows through */
+}
+
+.card, .skill-card, .experience-card {
+  background: rgba(255, 255, 255, 0.1); /* very subtle overlay */
+  border-radius: 10px;
+  padding: 1.5rem;
+}

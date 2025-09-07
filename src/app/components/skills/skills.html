@@ -1,0 +1,9 @@
+<div class="intro">
+    <h1>Skills</h1>
+  </div>
+<div class="skills-grid">
+  <div class="skill-card" *ngFor="let skill of skills">
+    <div class="icon-circle">{{ skill.charAt(0) }}</div>
+    <h4>{{ skill }}</h4>
+  </div>
+</div>

@@ -1,0 +1,61 @@
+.intro {
+    text-align: center;
+    margin-bottom: 3rem;
+    h1{
+      color: #ffd700;  
+    }
+}
+.experiences {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+
+  .experience-card {
+    background: #ffffff;
+    padding: 1.5rem;
+    border-radius: 12px;
+    border: 1px solid #e0e6ed;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+    &:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+      border-color: #2575fc;
+    }
+
+    h3 {
+      font-size: 1.2rem;
+      margin-bottom: 0.3rem;
+      color: #1f2d3d;
+      span {
+        font-weight: 500;
+        color: #2575fc;
+      }
+    }
+
+    .duration {
+      font-size: 0.9rem;
+      color: #666;
+      margin-bottom: 0.8rem;
+    }
+
+    .description {
+      font-size: 0.95rem;
+      margin-bottom: 0.8rem;
+      color: #444;
+      line-height: 1.5;
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 1.2rem;
+      li {
+        margin-bottom: 0.5rem;
+        font-size: 0.95rem;
+        color: #333;
+      }
+    }
+  }
+}
